@@ -1,0 +1,12 @@
+.app {
+  min-height: 100vh;
+  color: #10233a;
+  background:
+    radial-gradient(circle at top left, rgba(160, 210, 255, 0.22), transparent 28%),
+    linear-gradient(180deg, #f4f8fc 0%, #eef4f9 100%);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
